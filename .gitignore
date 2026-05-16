@@ -1,0 +1,19 @@
+# Compiled binaries (repo-root only, not nested paths)
+/work-cal-sync
+/meeting-alerter
+/ekprobe
+
+# macOS .app bundles produced by the Makefile
+/work-cal-sync.app/
+/meeting-alerter.app/
+
+# Go build artifacts
+*.exe
+*.test
+*.out
+
+# Mypy cache
+.mypy_cache/
+
+# Editor / OS noise
+.DS_Store
