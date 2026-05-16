@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>tel.dead.work-cal-sync</string>
+    <key>CFBundleName</key>
+    <string>work-cal-sync</string>
+    <key>CFBundleDisplayName</key>
+    <string>work-cal-sync</string>
+    <key>CFBundleVersion</key>
+    <string>0.1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleExecutable</key>
+    <string>work-cal-sync</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>work-cal-sync</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>work-cal-sync reads events from your work Exchange/O365 calendar so it can mirror them to your CalDAV server.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>work-cal-sync reads events from your work Exchange/O365 calendar so it can mirror them to your CalDAV server.</string>
+</dict>
+</plist>
